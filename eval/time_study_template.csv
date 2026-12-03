@@ -1,0 +1,3 @@
+participant,tender,condition,seconds,correct_items,total_items,usefulness_1_5
+P01,T001,manual,,,,
+P01,T004,assisted,,,,

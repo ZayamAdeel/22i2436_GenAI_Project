@@ -1,0 +1,9 @@
+streamlit>=1.37
+pypdfium2>=4.30
+python-dateutil>=2.8
+requests>=2.31
+openpyxl>=3.1
+numpy>=1.26
+# optional, only to read scanned pages (also install the Tesseract program itself):
+pytesseract>=0.3.10
+Pillow>=10
